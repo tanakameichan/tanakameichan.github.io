@@ -1,151 +1,19 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <!-- Google tag (gtag.js) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-6KTKNVVX2C"></script>
-            <script>
-             window.dataLayer = window.dataLayer || [];
-             function gtag(){dataLayer.push(arguments);}
-             gtag('js', new Date());
-              gtag('config', 'G-6KTKNVVX2C');
-            </script>
-
-    <!-- Google AdSense -->
-    <!-- AdSenseから指定されたコードをここに入れます -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9218186615437479"
-     crossorigin="anonymous"></script>
-     
-    <title>トップページ｜たなかさん家の初心者向け株式スクリーニングツール</title>
-    
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-          content="株初心者が日本株を探す際の候補探しを目的とした株式スクリーニングツールです。株価、配当利回り、PER、PBRなどの条件から銘柄を絞り込めます。">
-<!-- OGP設定（SNS・X/Twitterシェア用） -->
-    <meta property="og:site_name" content="たなかさん家の初心者向け株式スクリーニングツール">
-    <meta property="og:title" content="たなかさん家の初心者向け株式スクリーニングツール">
-    <meta property="og:description" content="株初心者が日本株を探す際の候補探しを目的とした株式スクリーニングツールです。株価、配当利回り、PER、PBRなどの条件から銘柄を絞り込めます。">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://tanakameichan.github.io/">
-  
-    <!-- Twitter (X) カード -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="たなかさん家の初心者向け株式スクリーニングツール">
-    <meta name="twitter:description" content="株初心者が日本株を探す際の候補探しを目的とした株式スクリーニングツールです。株価、配当利回り、PER、PBRなどの条件から銘柄を絞り込めます。">
-
-    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="css_js/style.css" type="text/css">
-    <script src="css_js/common.js"></script>
-
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0;url=https://tanaka-tools.tanakasan.workers.dev/">
+  <link rel="canonical" href="https://tanaka-tools.tanakasan.workers.dev/">
+  <title>サイト移転のお知らせ</title>
 </head>
-
 <body>
-
-<header id="header"></header>    <!-- ヘッダーリンク -->
-
-<main class="container">
-
-    <p class="lead">
-    「高配当株を始めてみたいけれど、銘柄が多すぎてどれを見ればいいか分からない…」<br>そんな悩みを持つ方向けに、<strong>株を調べる際の『最初のたたき台』</strong>を簡単に絞り込めるスクリーニングツールです。
-    </p>
-
-    <div class="tool-box">
-        <h2 style="border: none; margin-top: 0;">
-            株検索ツール簡易版
-        </h2>
-
-        <p>
-            膨大にある株をどう探せばいいのかわからない方向け、株価・配当利回り・PER・PBRを指定して、条件に合う銘柄を検索できます。
-            <br>※株価・財務指標等のデータ取得にはyfinanceを使用しています。データは最新の情報と異なる場合があります。
-        </p>
-
-        <a class="tool-button" href="https://tanakameichan.github.io/stock-screening/">
-            株検索ツールを使う
-        </a>
-    </div>
-
-    <h2>このサイトについて</h2>
-    <p>この株式スクリーニングツールは、株初心者の自分が「日本株は銘柄が多すぎて、最初にどの銘柄を調べればいいのか分からない」と感じたことをきっかけに作りました。</p>
-    <p>何千とある日本株を最初から一つずつ調べるのではなく、まず株価・配当利回り・PER・PBRなどの条件で候補を絞り込み、その後に気になった企業を自分で詳しく調べる、という使い方を想定しています。</p>
-    <p>そのため、このツールは「おすすめの株を自動的に選ぶ」ことを目的としていません。自分で企業について調べる前の、最初の候補探しを手助けすることを目的としています。</p>
-    <p>自分自身、株について勉強しながらPythonを使ってこのツールを作っており、現在もデータや機能を見直しながら少しずつ改善しています。ブログでも開発の過程や変更した内容を紹介しています。</p>
-
-    <h2>スクリーニングで使用する指標</h2>
-    <div class="point">
-        <h3>株価</h3>
-        <p>
-            検索する株価の上限を指定できます。
-            「5000円以下」など、自分が購入を検討している価格帯から
-            銘柄を探すことができます。
-        </p>
-    </div>
-
-    <div class="point">
-        <h3>配当利回り</h3>
-        <p>
-            配当利回りの下限を指定できます。
-            配当を重視して銘柄を探したい場合などに利用できます。
-        </p>
-    </div>
-
-    <div class="point">
-        <h3>PER</h3>
-        <p>
-            PER（株価収益率）の上限を指定できます。
-            株価と企業の利益の関係を見る際に利用される代表的な指標です。
-        </p>
-    </div>
-
-    <div class="point">
-        <h3>PBR</h3>
-        <p>
-            PBR（株価純資産倍率）の上限を指定できます。
-            株価と企業の純資産の関係を見る際に利用される指標です。
-        </p>
-    </div>
-
-    <div class="tool-box">
-        <h2 style="border: none; margin-top: 0;">
-            株検索ツール上位版
-        </h2>
-
-        <p>
-            簡易版に加えて、ROEや業界などの情報を利用して、銘柄を評価する機能を追加しています。
-            <br>現在は検索結果の上位10銘柄を掲載しています。
-        </p>
-
-        <a class="tool-button" href="https://tanakameichan.github.io/stock-screening/table.html">
-            上位版の結果を見る
-        </a>
-    </div>
-
-
-
-
-    <h2>利用について</h2>
-
-    <p>
-        株検索ツールは、入力した条件に基づいて銘柄を絞り込むための
-        補助ツールです。
-    </p>
-
-    <p>
-        検索結果は投資判断を保証するものではありません。
-        実際に投資を行う場合は、企業の業績や財務状況、
-        最新のニュースなども確認したうえで、ご自身で判断してください。
-    </p>
-
-    <div class="notice">
-        <strong>注意事項</strong><br>
-        当サイトの情報および株式スクリーニングツールは、
-        投資判断の参考として提供しています。
-        特定の銘柄の売買を推奨するものではありません。
-    </div>
-
-</main>
-
-<footer id="footer"></footer>    <!-- フッターリンク -->
-
-
+  <h1>サイトを移転しました</h1>
+  <p>新しいサイトへ自動的に移動します。</p>
+  <p>移動しない場合は
+    <a href="https://tanaka-tools.tanakasan.workers.dev/">
+      こちらをクリックしてください。
+    </a>
+  </p>
 </body>
 </html>
